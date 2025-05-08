@@ -8,7 +8,7 @@ This Wiki serves as the comprehensive Group Project Report, detailing all aspect
 
 **Quick Navigation / Table of Contents:**
 
-* **1. [Project Overview & Objectives](Project-Overview-and-Objectives)**
+* **1. [1. Project Overview and Objectives](https://github.com/L1PsterGram/S25_CSS_05_DC_CR/wiki/1.-Project-Overview-and-Objectives)**
 * **2. [Requirements Gathering and Tool Selection (Milestone 1)](Requirements-Gathering-and-Tool-Selection)**
     * 2.1. [Requirements Document](Requirements-Document)
     * 2.2. [Target Vulnerabilities](Target-Vulnerabilities)
