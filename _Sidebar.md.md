@@ -8,7 +8,7 @@
 
 * **Milestone 1: Requirements & Tool Selection** ✅
     * `[[Requirements Document]]`
-    * `[[Tool Evaluation Report]]`
+    * `[[3.1. Tool Evaluation Report]]`
 
 * **Milestone 2: Core Scanning Engine Dev.** ✅
     * `[[Core-Scanning-Engine-Development]]`
