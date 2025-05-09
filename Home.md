@@ -40,7 +40,7 @@ This Wiki serves as the comprehensive Group Project Report, detailing all aspect
     * 7.3. [7.3. Setup and Usage Guide (Summary)](https://github.com/L1PsterGram/S25_CSS_05_DC_CR/wiki/7.-Finalized-Tool-Overview-and-Deployment#73-setup-and-usage-guide-summary)
 * **8. [8. Project Management & Contributions (Project-Management-and-Contributions.md)](https://github.com/L1PsterGram/S25_CSS_05_DC_CR/wiki/8.-Project-Management-&-Contributions#8-project-management--contributions-project-management-and-contributionsmd)**
     * 8.1. [8.1. Team Roles & Responsibilities](https://github.com/L1PsterGram/S25_CSS_05_DC_CR/wiki/8.-Project-Management-&-Contributions#81-team-roles--responsibilities)
-    * 8.2. [[8.2. GitHub Project Board Usage](https://github.com/L1PsterGram/S25_CSS_05_DC_CR/wiki/8.-Project-Management-&-Contributions#82-github-project-board-usage)
+    * 8.2. [8.2. GitHub Project Board Usage](https://github.com/L1PsterGram/S25_CSS_05_DC_CR/wiki/8.-Project-Management-&-Contributions#82-github-project-board-usage)
     * 8.3. [8.3. Meeting Notes Summary](https://github.com/L1PsterGram/S25_CSS_05_DC_CR/wiki/8.-Project-Management-&-Contributions#83-meeting-notes-summary)
 * **9. [9. Conclusion & Future Work (Conclusion-and-Future-Work.md)](https://github.com/L1PsterGram/S25_CSS_05_DC_CR/wiki/9.-Conclusion-&-Future-Work#9-conclusion--future-work-conclusion-and-future-workmd)**
     * 9.1. [9.1. Project Conclusion](https://github.com/L1PsterGram/S25_CSS_05_DC_CR/wiki/9.-Conclusion-&-Future-Work#91-project-conclusion)
